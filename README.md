@@ -118,4 +118,4 @@ LICENSE
 
 ## License
 
-[MIT](LICENSE)
+Released under the [MIT License](LICENSE) · © 2024 Shuzukochan
