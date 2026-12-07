@@ -113,4 +113,9 @@ music/
 languages/            # message strings
 ui/                   # colours and icons
 web/index.html        # status page
+LICENSE
 ```
+
+## License
+
+[MIT](LICENSE)
